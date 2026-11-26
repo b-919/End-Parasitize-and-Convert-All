@@ -77,6 +77,7 @@ public class epca {
         ModMenus.MENUS.register(modEventBus);
 
         ModConfig.register();
+        MobStatsConfig.register();
         ExperimentalConfig.register();
         WingChestManager.init();
 
@@ -117,6 +118,8 @@ public class epca {
     private void onModConfigChanged(final ModConfigEvent event) {
         if (event.getConfig().getSpec() == ModConfig.SPEC) {
             ModConfig.refreshInfectableMobs();
+        }
+        if (event.getConfig().getSpec() == MobStatsConfig.SPEC) {
             MobStatsConfig.refresh();
         }
     }
