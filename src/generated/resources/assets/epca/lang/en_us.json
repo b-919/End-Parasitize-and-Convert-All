@@ -539,5 +539,6 @@
   "epca.raid.started": "An infested raid has begun!",
   "epca.note.detail.missing": "Not enough materials to unlock the details: need %s",
   "epca.note.detail.locked_entry": "You have not discovered this parasite in the note yet",
-  "epca.note.detail.success": "Unlocked details: %s"
+  "epca.note.detail.success": "Unlocked details: %s",
+  "epca.message.beckon_spawn_blocked": "Beckon spawning is blocked by the current config (disabled, per-dimension/per-chunk limit, or surface-only)."
 }

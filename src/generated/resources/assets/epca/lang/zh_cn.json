@@ -539,5 +539,6 @@
   "epca.raid.started": "虫染袭击开始了！",
   "epca.note.detail.missing": "材料不足，无法解锁详细数据：需要 %s",
   "epca.note.detail.locked_entry": "你还没有在笔记里发现这个寄生体",
-  "epca.note.detail.success": "已解锁详细数据：%s"
+  "epca.note.detail.success": "已解锁详细数据：%s",
+  "epca.message.beckon_spawn_blocked": "当前配置阻止召唤柱生成（已禁用、维度/区块数量上限或仅可在地表生成）。"
 }
