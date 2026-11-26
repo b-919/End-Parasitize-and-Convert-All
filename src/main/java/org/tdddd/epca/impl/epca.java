@@ -77,6 +77,7 @@ public class epca {
         ModMenus.MENUS.register(modEventBus);
 
         ModConfig.register();
+        ExperimentalConfig.register();
         WingChestManager.init();
 
         if (org.tdddd.epca.impl.compat.EejCompat.loaded()) {
